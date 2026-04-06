@@ -2,7 +2,7 @@ import 'package:budgetly/features/finance/domain/category.dart';
 import 'package:dynamic_icons/dynamic_icons.dart';
 import 'package:flutter/material.dart';
 
-import '../../../../core/theme.dart';
+import '../../../../core/theme/theme.dart';
 
 class SelectCategoryItem extends StatelessWidget {
   final Category category;

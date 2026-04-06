@@ -1,6 +1,6 @@
 import 'package:dynamic_icons/dynamic_icons.dart';
 import 'package:flutter/material.dart';
-import '../../../../core/theme.dart';
+import '../../../../core/theme/theme.dart';
 
 class SelectItem extends StatelessWidget {
   final String icon;

@@ -1,4 +1,6 @@
-class Account {
+import 'package:equatable/equatable.dart';
+
+class Account extends Equatable{
   final int id;
   final int? userId;
   final String name;
@@ -20,4 +22,7 @@ class Account {
     type: json['type'],
     balance: (json['balance'] as num).toDouble(),
   );
+
+  @override
+  List<Object?> get props => [id, userId, name, type, balance];
 }

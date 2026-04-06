@@ -1,7 +1,7 @@
 import 'package:budgetly/features/finance/presentation/widgets/transaction_item.dart';
 import 'package:flutter/material.dart';
 
-import '../../../../core/theme.dart';
+import '../../../../core/theme/theme.dart';
 
 class DateGroup extends StatelessWidget {
   final String dateLabel;

@@ -1,4 +1,6 @@
-class Category {
+import 'package:equatable/equatable.dart';
+
+class Category extends Equatable {
   final int id;
   final int? userId;
   final String name;
@@ -6,7 +8,7 @@ class Category {
   final String icon;
   final String color;
 
-  Category({
+  const Category({
     required this.id,
     this.userId,
     required this.name,
@@ -23,4 +25,7 @@ class Category {
     icon: json['icon'] ?? 'category',
     color: json['color'] ?? 'slate',
   );
+
+  @override
+  List<Object?> get props => [id, userId, name, type, icon, color];
 }

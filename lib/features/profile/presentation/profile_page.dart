@@ -12,7 +12,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import '../../../core/theme.dart';
+import '../../../core/theme/theme.dart';
 import '../../auth/presentation/bloc/auth_bloc.dart';
 import 'bloc/profile_bloc/profile_bloc.dart';
 

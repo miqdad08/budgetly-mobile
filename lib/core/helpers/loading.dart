@@ -1,4 +1,4 @@
-import 'package:budgetly/core/theme.dart';
+import 'package:budgetly/core/theme/theme.dart';
 import 'package:flutter/material.dart';
 
 class ProgressBar {

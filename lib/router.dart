@@ -7,7 +7,7 @@ import 'package:budgetly/features/finance/domain/transaction.dart';
 import 'package:budgetly/features/finance/presentation/add_transaction_page.dart';
 import 'package:budgetly/features/main_nav/main_nav.dart';
 import 'package:budgetly/features/profile/presentation/add_account_page.dart';
-import 'package:budgetly/features/profile/presentation/category_form_page.dart';
+import 'package:budgetly/features/profile/presentation/add_category_page.dart';
 import 'package:go_router/go_router.dart';
 
 import 'features/finance/presentation/home_page.dart';
@@ -56,13 +56,14 @@ final router = GoRouter(
     GoRoute(
       path: "/${AddAccountPage.routeName}",
       name: AddAccountPage.routeName,
-      builder: (context, state) => AddAccountPage(account: state.extra as Account?,),
+      builder: (context, state) =>
+          AddAccountPage(account: state.extra as Account?),
     ),
     GoRoute(
-      path: "/${CategoryFormPage.routeName}",
-      name: CategoryFormPage.routeName,
+      path: "/${AddCategoryPage.routeName}",
+      name: AddCategoryPage.routeName,
       builder: (context, state) =>
-          CategoryFormPage(category: state.extra as Category?),
+          AddCategoryPage(category: state.extra as Category?),
     ),
   ],
 );

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../../../core/theme.dart';
+import '../../../../core/theme/theme.dart';
 
 class SpendingBarChart extends StatelessWidget {
   final List<double> data; // raw spending amounts (e.g., 125000, 75000)

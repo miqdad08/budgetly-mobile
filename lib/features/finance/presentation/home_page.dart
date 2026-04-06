@@ -14,7 +14,7 @@ import 'package:logger/logger.dart';
 
 import '../../../common_widgets/custom_app_bar.dart';
 import '../../../core/helpers/helpers.dart';
-import '../../../core/theme.dart';
+import '../../../core/theme/theme.dart';
 import '../../auth/presentation/bloc/auth_bloc.dart';
 import 'add_transaction_page.dart';
 

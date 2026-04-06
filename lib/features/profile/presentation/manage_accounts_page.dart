@@ -1,7 +1,7 @@
 import 'package:budgetly/common_widgets/custom_app_bar.dart';
 import 'package:budgetly/core/helpers/helpers.dart';
 import 'package:budgetly/features/profile/presentation/add_account_page.dart';
-import 'package:budgetly/features/profile/presentation/category_form_page.dart';
+import 'package:budgetly/features/profile/presentation/add_category_page.dart';
 import 'package:budgetly/features/profile/presentation/profile_page.dart';
 import 'package:budgetly/features/profile/presentation/widgets/edit_category_item.dart';
 import 'package:dynamic_icons/dynamic_icons.dart';
@@ -10,7 +10,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import '../../../core/theme.dart';
+import '../../../core/theme/theme.dart';
 import '../../auth/presentation/bloc/auth_bloc.dart';
 import '../../finance/domain/account.dart';
 import '../../finance/domain/category.dart';
@@ -189,7 +189,7 @@ class _CategoriesSection extends StatelessWidget {
             InkWell(
               onTap: () async {
                 final refreshed = await context.pushNamed(
-                  CategoryFormPage.routeName,
+                  AddCategoryPage.routeName,
                 );
                 if (refreshed == true) _refreshParent(context);
               },
@@ -251,7 +251,7 @@ class _CategoryItem extends StatelessWidget {
 
   void _editCategory(BuildContext context) async {
     final refreshed = await context.pushNamed(
-      CategoryFormPage.routeName,
+      AddCategoryPage.routeName,
       extra: category,
     );
     if (refreshed == true) _refreshParent(context);

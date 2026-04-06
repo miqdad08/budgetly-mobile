@@ -4,7 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import '../../../core/theme.dart';
+import '../../../core/theme/theme.dart';
 import '../../main_nav/main_nav.dart';
 import 'bloc/auth_bloc.dart';
 

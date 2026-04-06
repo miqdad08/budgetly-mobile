@@ -3,7 +3,7 @@ import 'package:budgetly/features/finance/domain/account.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import '../../../../core/theme.dart';
+import '../../../../core/theme/theme.dart';
 
 class AccountCard extends StatelessWidget {
   final Account account;

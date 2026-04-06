@@ -6,22 +6,22 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../core/theme.dart';
+import '../../../core/theme/theme.dart';
 import '../../auth/presentation/bloc/auth_bloc.dart';
 import '../../finance/domain/category.dart';
 import 'bloc/categories_bloc/categories_bloc.dart';
 
-class CategoryFormPage extends StatefulWidget {
+class AddCategoryPage extends StatefulWidget {
   static const String routeName = 'category-form-page';
   final Category? category;
 
-  const CategoryFormPage({super.key, this.category});
+  const AddCategoryPage({super.key, this.category});
 
   @override
-  State<CategoryFormPage> createState() => _CategoryFormPageState();
+  State<AddCategoryPage> createState() => _AddCategoryPageState();
 }
 
-class _CategoryFormPageState extends State<CategoryFormPage> {
+class _AddCategoryPageState extends State<AddCategoryPage> {
   final TextEditingController _nameController = TextEditingController();
   String _selectedType = 'expense';
   String _selectedIcon = 'restaurant';
